@@ -9,7 +9,7 @@ category: data
 related_publications: false
 ---
 
-The **Corporate Talks** dashboard tracks thematic discussion intensity (exposure %) across a curated set of topics in S&P 500 earnings call transcripts (2014Q1–present).
+The **Corporate Talks** dashboard tracks thematic discussion intensity (exposure %) across a curated set of topics in S&P 500 earnings call transcripts (2014Q1–2024Q4, latest quarter partial).
 
 - All Topics view: Top 10 topics by average exposure.
 - Detailed view: Per-topic trends with sector / industry / firm filtering.

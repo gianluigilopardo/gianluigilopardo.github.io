@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[SMACE](https://link.springer.com/chapter/10.1007/978-3-031-263) got accepted @[ECML](https://ecmlpkdd.org/2022/), my first conference paper!
+[SMACE](https://link.springer.com/chapter/10.1007/978-3-031-26387-3_20) got accepted @[ECML](https://ecmlpkdd.org/2022/), my first conference paper!

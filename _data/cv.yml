@@ -13,7 +13,7 @@
 - title: Professional Experience
   type: time_table
   contents:
-    - title: Senior Risk Modeller
+    - title: Senior Consultant, Credit Risk
       institution: <a href='https://www.prometeia.com/'>Prometeia</a>
       year: May 2026-present
       location: Rome, Italy
@@ -43,7 +43,7 @@
       description:
         - Research and development of machine learning methods for financial markets and policy analysis, exploiting non-traditional data sources
         - Led research project developing firm-level AI exposure measures using textual analysis, examining impact on financial performance
-        - Co-authored <a href='https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3093~458d28b4bc.en.pdf?35448d13078514c607eed78f10606c0d'>ECB Working Paper</a> (under journal submission) and <a href='https://cepr.org/voxeu/columns/what-corporate-earnings-calls-reveal-about-ai-stock-rally'>VoxEU column</a>, presenting findings at internal seminars
+        - Co-authored <a href='https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3093~458d28b4bc.en.pdf?35448d13078514c607eed78f10606c0d'>ECB Working Paper</a> and <a href='https://cepr.org/voxeu/columns/what-corporate-earnings-calls-reveal-about-ai-stock-rally'>VoxEU column</a>, presenting findings at internal seminars
         - Proposed and developed Trump Tariff Threats Index from analysis of tweets, subsequently integrated into division's policy analysis toolkit
 
     - title: Doctoral Researcher

@@ -9,7 +9,7 @@ category: data
 related_publications: false
 ---
 
-The **GenAI Talks** dashboard provides quarterly Generative AI exposure and sentiment indicators extracted from 22,000+ S&P 500 earnings call transcripts (2014Q1–present).
+The **GenAI Talks** dashboard provides quarterly Generative AI exposure and sentiment indicators extracted from 22,000+ S&P 500 earnings call transcripts (2013Q2–2025Q1, latest quarter partial).
 
 - Exposure: Share (%) of transcript paragraphs classified as Generative AI.
 - Sentiment: Distribution across Risk, Adoption, Opportunity.

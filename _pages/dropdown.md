@@ -2,6 +2,7 @@
 layout: page
 title: submenus
 nav: false
+sitemap: false
 nav_order: 8
 dropdown: false
 children:

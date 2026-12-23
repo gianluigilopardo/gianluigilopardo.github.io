@@ -33,5 +33,5 @@ I work as a **senior consultant** at [Prometeia](https://www.prometeia.com/), wh
 
 I hold a **PhD** from [Inria](https://inria.fr) and [Université Côte d'Azur](https://univ-cotedazur.fr/), where I studied the foundations of machine learning interpretability under the supervision of [Damien Garreau](https://sites.google.com/view/damien-garreau/home) and [Frédéric Precioso](https://webusers.i3s.unice.fr/~precioso/). My [thesis](https://theses.hal.science/tel-04917007/) received the [2025 Young Researcher Prize](https://math.univ-cotedazur.fr/laboratoire/news/phd-awards-0) from Métropole Nice Côte d'Azur. Before that, I earned an **MSc in mathematical engineering** and a **BSc in applied mathematics** from [Politecnico di Torino](https://www.polito.it/).
 
-Away from work, I'm usually on my bike, hiking or [running](https://www.strava.com/athletes/95147093). Drop me a line if you're ever in Rome or [Brienza](https://www.discoverbrienza.it)!
+Away from work, I'm usually on my bike, hiking or running. Drop me a line if you're ever in Rome or [Brienza](https://www.discoverbrienza.it)!
 
